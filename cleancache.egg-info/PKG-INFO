@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: cleancache
+Version: 0.1.0
+Summary: Simple Linux cache cleaning tool
+Author: Raya
+Author-email: moonvyy33@gmail.com
+Requires-Python: >=3.7

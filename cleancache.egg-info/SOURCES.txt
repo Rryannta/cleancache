@@ -1,0 +1,10 @@
+setup.py
+cleancache/__init__.py
+cleancache/cli.py
+cleancache/core.py
+cleancache.egg-info/PKG-INFO
+cleancache.egg-info/SOURCES.txt
+cleancache.egg-info/dependency_links.txt
+cleancache.egg-info/entry_points.txt
+cleancache.egg-info/requires.txt
+cleancache.egg-info/top_level.txt
